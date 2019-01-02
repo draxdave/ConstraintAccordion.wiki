@@ -4,16 +4,19 @@ ConstraintAccordion is a [constraint-layout](https://developer.android.com/train
 
 ***
 
+
+
 ### Features:
 * Super light
 * Easy to use
+
+
 
 ### How to use:
 
  **Step 1.** Add the **JitPack** repository to your build file.
 
 Add it in your **root build.gradle** at the end of repositories
-
 
 ```
 allprojects {
@@ -31,6 +34,7 @@ allprojects {
 
 
 
+
 **Step 2.** Add the dependency.
 
 ```
@@ -40,6 +44,10 @@ dependencies {
 
 	}
 ```
+
+
+
+
 **Step 3.** Push the list.
 
 ```
@@ -49,6 +57,8 @@ AccordionList accordionList = findViewById(R.id.accordion);
                 .push(accordionItems)
                 .build();
 ```
+
+
 
 * You also can push list items asynchronously(one by one or bulk) .
 
@@ -61,12 +71,20 @@ _That's it!_
 
 
 
+
+
 ### To-do:
 * [ ] Clear from Card-View
 * [ ] Handle indefinite list items
 * [ ] Redesign UI
 * [ ] Make styles public
 
-feel free to collaborate/contribute (It would welcomed).
+
+
+
+
+feel free to collaborate/contribute (It would be a pleasure and surely welcomed).
+
+
 
 
