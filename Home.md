@@ -62,7 +62,7 @@ Place AccordionList tag inside your xml layout or view.
 
 
 
-**Step 3.** Push the list.
+**Step 4.** Push the list.
 
 ```
 AccordionList accordionList = findViewById(R.id.accordion);
