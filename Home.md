@@ -50,6 +50,20 @@ dependencies {
 
 **Step 3.** Push the list.
 
+Place AccordionList tag inside your xml layout or view.
+```
+...
+<ir.drax.constraintaccordionlist.AccordionList
+                android:id="@+id/accordion"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+...
+```
+
+
+
+**Step 3.** Push the list.
+
 ```
 AccordionList accordionList = findViewById(R.id.accordion);
         accordionList
